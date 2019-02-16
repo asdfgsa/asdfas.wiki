@@ -4,6 +4,6 @@
 
 [vfasfsgaebeds](https://github.com/asdfgsa/asdfas/wiki/ascadv)
 
-[argnsrnrnrsd](https://www.youtube.com/)
+[deneme](https://github.com/asdfgsa/asdfas/wiki/denneme)
 
 ### asdf
